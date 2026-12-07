@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [storytold/craft-anything](https://github.com/storytold/craft-anything), kept for building apps and websites with AI. Craft Anything is a desktop app (early alpha, written in Rust) that studies a website, app or game you point it at, then has a coding agent such as Claude Code build your own version. It works in four steps: Study, Build, Check and Ready. It compares the new build with the original and refines it, and you approve anything outside the rules. By default it works "clean room", only from what's visible, and it can also run as a CLI or an MCP server for other agents. Installers for Windows, macOS and Linux are on the original repo's Releases page.
+
+---
+
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>
